@@ -852,6 +852,82 @@ a:focus-visible {
   color: inherit;
 }
 
+/* Page de texte : politique de confidentialité */
+
+.haut--texte {
+  padding-bottom: 4rem;
+}
+
+.texte {
+  max-width: 54rem;
+  padding-top: 3.5rem;
+  padding-bottom: 4rem;
+}
+
+.texte h2 {
+  margin-top: 2.75rem;
+  font-size: 1.75rem;
+  scroll-margin-top: 1.5rem;
+}
+
+.texte p,
+.texte ul {
+  margin-top: 0.9rem;
+}
+
+.texte ul {
+  margin-bottom: 0;
+  padding-left: 1.25rem;
+}
+
+.texte li + li {
+  margin-top: 0.4rem;
+}
+
+.texte a {
+  color: var(--ambre-fonce);
+  text-underline-offset: 3px;
+}
+
+.texte__date {
+  margin-top: 0;
+  font-size: 0.975rem;
+  color: #5c646a;
+}
+
+/* Tableau qui défile de côté sur un petit écran. */
+.tableau {
+  margin-top: 1.1rem;
+  overflow-x: auto;
+}
+
+.tableau table {
+  width: 100%;
+  min-width: 34rem;
+  border-collapse: collapse;
+  font-size: 1rem;
+}
+
+.tableau th,
+.tableau td {
+  padding: 0.65rem 1rem 0.65rem 0;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--trait);
+}
+
+.tableau thead th {
+  font-family: var(--titres);
+  font-size: 1.0625rem;
+  color: var(--nuit);
+  border-bottom: 3px solid var(--ambre);
+}
+
+.tableau tbody th {
+  font-weight: 600;
+  color: var(--nuit);
+}
+
 /* Écrans moyens et petits */
 
 @media (max-width: 62rem) {
